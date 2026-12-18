@@ -42,7 +42,7 @@ function Footer() {
                     </div>
                     <div className="d-flex align-items-center mb-4 opacity-75 text-white text-truncate">
                         <i className="fa-regular fa-envelope text-primary me-3"></i>
-                        <span>concierge@sanctuarystays.com</span>
+                        <span>support@bookease.com</span>
                     </div>
                     <p className="fw-bold text-white mb-0">Available 24/7 for our members</p>
                 </div>
